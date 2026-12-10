@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anton Louise P. De Ocampo, Ph.D.</title>
+<meta name="claude:search" content="An online curriculum vitae for an electronics engineering professor and researcher in applied machine learning for signal processing. It lists education, appointments, funded projects, patents, awards, international fellowships, supervision and a searchable list of publications. Styled like an engineering datasheet in cobalt and white, with a stem plot of papers per year.">
+<meta name="description" content="Anton Louise P. De Ocampo, Ph.D. — Associate Professor and Head of the Digital Transformation Center, Batangas State University. Research in applied machine learning for signal processing and estimation.">
+<meta property="og:title" content="Anton Louise P. De Ocampo, Ph.D.">
+<meta property="og:description" content="Associate Professor, Batangas State University · Fulbright Visiting Scholar 2026 · Applied machine learning for signal processing and estimation.">
+<meta property="og:image" content="photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal personal page for an engineering professor: calm, exact, proud of the record
+   IDEA an engineering datasheet for one researcher; output measured as a discrete-time signal x[n]
+   PICTURE a full-width stem plot of peer-reviewed papers per year, journal and conference stems
+   COLOUR cobalt #1240e0 title strip, white ground, black ink, pale #eef2ff zones; night #0a0d18
+   TYPE Space Grotesk 600 for names and headings + Inter for text
+   LAYOUT cobalt strip with photo, name and links across the top, stem plot beneath with figures; one column of exact panels below; phone stacks photo, name, plot */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d12,#e9ecf5);--mute:light-dark(#4a5163,#a3abc2);--zone:light-dark(#eef2ff,#121933);--rule:light-dark(#d5dbee,#26304f);--co:#1240e0;--co2:light-dark(#1240e0,#7d9bff);--ac:light-dark(#0b0d12,#ffd84d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--co2);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--co2);outline-offset:2px;border-radius:4px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:20px;text-wrap:balance}
+h3{font-size:19px;line-height:1.3}
+p{margin:0 0 12px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(32px,4.5vw,64px);padding-inline:max(5vw,16px)}
+.band+.band{border-top:1px solid var(--rule)}
+.zone{background:var(--zone)}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+.nowrap{white-space:nowrap}
+.strip{background:var(--co);color:#fff;padding-block:clamp(28px,4vw,52px) clamp(24px,3vw,40px);padding-inline:max(5vw,16px)}
+.strip a{color:#fff}
+.head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}
+.photo{width:clamp(140px,16vw,200px);height:auto;max-width:none;object-fit:contain;align-self:center;border:3px solid #fff;border-radius:6px;background:#0d2fa8}
+.strip h1{font-size:clamp(34px,5vw,56px);margin-bottom:10px}
+.role{font-size:clamp(17px,1.6vw,20px);margin:0 0 4px;font-weight:500}
+.aff{margin:0 0 16px;color:#d9e1ff}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid rgba(255,255,255,.55);border-radius:999px;text-decoration:none;font-size:14px;font-weight:500}
+.links a:hover{background:#fff;color:var(--co)}
+.badge{display:inline-block;background:#fff;color:#0d2fa8;font-weight:600;font-size:14px;padding:4px 12px;border-radius:4px;margin-bottom:14px}
+nav{position:relative;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .scroll{display:flex;gap:4px;padding-inline:max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+nav a{flex:none;padding:12px 12px;min-height:44px;font-size:14px;font-weight:500;text-decoration:none;color:var(--ink)}
+nav a:hover{color:var(--co2)}
+@media(min-width:900px){nav{position:sticky;top:0}}
+.signal{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:stretch}
+.fig{position:relative;min-height:320px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);align-content:start}
+.figs div{background:var(--bg);padding:14px 16px}
+.figs b{display:block;font:600 clamp(28px,3vw,36px)/1 "Space Grotesk",sans-serif;color:var(--co2);margin-bottom:6px}
+.figs span{font-size:14px;color:var(--mute);line-height:1.35;display:block}
+.cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline;margin-bottom:8px}
+.key{display:flex;gap:18px;font-size:14px;color:var(--mute)}
+.key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;padding:0;list-style:none}
+.tags li{border:1px solid var(--rule);background:var(--bg);border-radius:4px;padding:4px 10px;font-size:14px}
+.hang{list-style:none;margin:0;padding:0}
+.hang li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--rule)}
+.hang li:first-child{border-top:0}
+.hang .yr{font:600 22px/1.2 "Space Grotesk",sans-serif;color:var(--co2)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:20px}
+.card .when{font-size:14px;color:var(--co2);font-weight:600;margin-bottom:6px}
+.card h3{margin-bottom:8px}
+.card p{font-size:15px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;font-size:14px;color:var(--mute);border-bottom:2px solid var(--ink);padding:8px 10px}
+td{padding:10px;border-bottom:1px solid var(--rule);vertical-align:top}
+td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.entry{padding:14px 0;border-top:1px solid var(--rule)}
+.entry:first-of-type{border-top:0;padding-top:0}
+.entry .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}
+.entry .top span{white-space:nowrap;color:var(--mute);font-size:14px}
+.entry p{margin:2px 0 0;font-size:15px;color:var(--mute)}
+ul.plain{margin:0;padding-left:1.1em}
+ul.plain li{margin:0 0 8px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.tools input{font:16px Inter,sans-serif;padding:10px 14px;min-height:44px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);flex:1 1 260px}
+.chip{font:500 14px Inter,sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--co);border-color:var(--co);color:#fff}
+.count{font-size:14px;color:var(--mute)}
+.yearh{font:600 20px "Space Grotesk",sans-serif;color:var(--co2);margin:22px 0 6px;padding-bottom:4px;border-bottom:1px solid var(--rule)}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{padding:10px 0 10px 64px;position:relative;border-bottom:1px solid var(--rule);font-size:15px}
+.pubs li .k{position:absolute;left:0;top:12px;font-size:12px;font-weight:600;padding:2px 6px;border-radius:3px;border:1px solid var(--co2);color:var(--co2)}
+.pubs li .k.j{background:var(--co);border-color:var(--co);color:#fff}
+.pubs .t{font-weight:600;display:block;line-height:1.4}
+.pubs .a,.pubs .v{color:var(--mute);display:block}
+.pubs .v a{overflow-wrap:anywhere}
+.me{color:var(--ink);font-weight:600}
+.empty{padding:20px 0;color:var(--mute)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.gal button{all:unset;cursor:pointer;display:block;border-radius:6px;overflow:hidden;border:1px solid var(--rule);background:var(--bg)}
+.gal button:focus-visible{outline:3px solid var(--co2)}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .3s}
+.gal button:hover img{transform:scale(1.03)}
+.gal span{display:block;padding:10px 12px;font-size:14px}
+dialog{border:0;padding:0;max-width:min(1000px,94vw);background:var(--bg);color:var(--ink);border-radius:8px}
+dialog::backdrop{background:rgba(5,8,20,.82)}
+dialog img{max-height:78vh;width:auto;margin:0 auto}
+dialog .bar{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 16px}
+dialog button{font:500 14px Inter,sans-serif;min-height:44px;padding:8px 16px;border-radius:6px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+footer{background:var(--co);color:#fff}
+footer a{color:#fff}
+footer .two p{color:#d9e1ff}
+@media(prefers-reduced-motion:reduce){.gal img{transition:none}}
+@media(max-width:900px){.signal{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(4,minmax(0,1fr))}.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.head{grid-template-columns:minmax(0,1fr)}.photo{width:150px}.two{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.fig{min-height:260px}.pubs li{padding-left:0;padding-top:34px}.hang li{grid-template-columns:3.4em minmax(0,1fr);gap:10px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:14px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);font-size:13px;text-align:left;flex:none}.stack td:first-child{display:block;text-align:left;font-weight:600}.stack td:first-child::before{content:none}}
+@media print{nav,.tools,#gallery{display:none}.strip,footer{background:#fff;color:#000}.strip a,footer a{color:#000}}
+</style>
+</head>
+<body>
+
+<header class="strip">
+  <div class="wrap head">
+    <img class="photo" src="photo.jpg" alt="Portrait of Anton Louise P. De Ocampo" width="709" height="833">
+    <div>
+      <span class="badge">Fulbright Visiting Scholar, North Dakota State University · 2026–2027</span>
+      <h1>Anton Louise P. De Ocampo, Ph.D.</h1>
+      <p class="role">Associate Professor, Department of Electronics Engineering &amp; Head, Digital Transformation Center</p>
+      <p class="aff">Batangas State University – The National Engineering University, Philippines · Registered Electronics Engineer · IEEE Senior Member</p>
+      <div class="links">
+        <a href="https://scholar.google.com/citations?user=c5_ClrUAAAAJ">Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-6280-6259">ORCID</a>
+        <a href="https://www.scopus.com/authid/detail.uri?authorId=57202279546">Scopus</a>
+        <a href="https://ieeexplore.ieee.org/author/37086289884">IEEE Xplore</a>
+        <a href="https://www.linkedin.com/in/anton-louise-de-ocampo-789048224/">LinkedIn</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="scroll">
+  <a href="#about">About</a><a href="#awards">Awards</a><a href="#international">International</a><a href="#projects">Projects</a><a href="#ip">Patents &amp; IP</a><a href="#education">Education &amp; roles</a><a href="#publications">Publications</a><a href="#supervision">Supervision</a><a href="#talks">Talks</a><a href="#service">Service</a><a href="#gallery" id="navgal" hidden>Gallery</a><a href="#contact">Contact</a>
+</div></nav>
+
+<main>
+<section class="band" aria-labelledby="sig-h">
+  <div class="wrap signal">
+    <div>
+      <div class="cap">
+        <h2 id="sig-h" style="margin:0;font-size:clamp(22px,2.4vw,28px)">77 peer-reviewed papers since 2017, 29 of them in 2025 and 2026</h2>
+        <div class="key"><span><i style="background:var(--co2)"></i>Conference</span><span><i style="background:var(--ac)"></i>Journal</span></div>
+      </div>
+      <div class="fig" id="stem" role="img" aria-label="Stem plot of journal and conference papers per year, 2017 to 2026"><svg id="stemsvg"></svg></div>
+    </div>
+    <div class="figs" aria-label="Key figures">
+      <div><b>25</b><span>journal articles</span></div>
+      <div><b>52</b><span>conference papers</span></div>
+      <div><b>2</b><span>patent applications allowed</span></div>
+      <div><b>3</b><span>copyrights &amp; industrial design</span></div>
+      <div><b>11</b><span>funded R&amp;D projects</span></div>
+      <div><b>4</b><span>as project leader</span></div>
+      <div><b>7</b><span>Ph.D. advisees</span></div>
+      <div><b>4</b><span>master's advisees</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band zone" id="about" aria-labelledby="about-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="about-h">About</h2>
+      <p>I am an electronics engineer working on learning-based estimation for low-cost sensing, applied in agriculture, aquaculture and the environment. I head the Digital Transformation Center of Batangas State University, where I lead machine learning and IoT research and mentor faculty researchers.</p>
+      <p>I have led projects funded by DOST, DOST-PCAARRD and DOST-PCHRD, hold two patent applications allowed after substantive examination, an industrial design and two software copyrights, and advise doctoral and master's research.</p>
+      <p>From September 2026 to January 2027 I am a Fulbright Visiting Scholar at North Dakota State University, estimating battery impedance spectra from sparse, low-cost measurements.</p>
+    </div>
+    <div>
+      <h3 style="margin-bottom:8px">Field of expertise</h3>
+      <p>Applied machine learning in signal processing and estimation.</p>
+      <h3 style="margin:18px 0 8px">Research interests</h3>
+      <ul class="tags">
+        <li>Vision-based sensing</li><li>Low-cost electrochemical impedance spectroscopy</li><li>Battery diagnostics</li><li>Satellite data processing</li><li>Quality estimation for list decoding</li><li>Edge AI deployment</li><li>Deep learning</li><li>UAV and remote sensing</li><li>IoT and smart agriculture</li><li>Digital signal processing</li>
+      </ul>
+      <h3 style="margin:18px 0 8px">Teaching</h3>
+      <p>Signals, Systems and Signal Processing · Numerical Methods · Neural Networks · Machine Learning</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="awards" aria-labelledby="aw-h">
+  <div class="wrap">
+    <h2 id="aw-h">Awards and recognition</h2>
+    <ul class="hang" id="awardlist"></ul>
+  </div>
+</section>
+
+<section class="band zone" id="international" aria-labelledby="int-h">
+  <div class="wrap">
+    <h2 id="int-h">International research engagements</h2>
+    <div class="cards">
+      <article class="card"><div class="when">Sep 2026 – Jan 2027 · USA</div><h3>Fulbright Visiting Scholar</h3><p>Advanced Research and University Lecturing Program (PAEF), Department of Coatings and Polymeric Materials, North Dakota State University. Host: Dr. Eugene B. Caldona.</p><p class="mute">Project: <i>Estimation of EIS Spectra from Sparse Measurements using the CN0510 EIS Development Kit</i>, benchmarked against a Gamry Reference 620 potentiostat. Outreach lecturing visit to Colorado School of Mines.</p></article>
+      <article class="card"><div class="when">Oct 2025 · France</div><h3>Visiting Researcher, Séjour Scientifique de Haut Niveau</h3><p>Institute of Electronics, Microelectronics and Nanotechnology (IEMN, UMR CNRS 8520), Université Polytechnique Hauts-de-France, Valenciennes.</p><p class="mute">Hybrid vision transformer with extreme learning machine for list decoding in error-prone video transmission, published at IEEE MIPR 2026.</p></article>
+      <article class="card"><div class="when">Dec 2024 · France</div><h3>International Invited Speaker</h3><p>University of Lille, International Invited Speaker Scheme (IEMN/TELICE group).</p><p class="mute">Lectures on machine learning for digital signal processing and a faculty seminar on machine learning for video compression.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="projects" aria-labelledby="pr-h">
+  <div class="wrap">
+    <h2 id="pr-h">Research projects and grants</h2>
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>Project</th><th>Funder</th><th>Role</th><th class="num">Years</th><th class="num">Budget (PHP)</th></tr></thead>
+      <tbody id="projrows"></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="band zone" id="ip" aria-labelledby="ip-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="ip-h">Patents and intellectual property</h2>
+      <p class="mute small">Patent applications allowed after substantive examination; grant pending payment of issuance fee.</p>
+      <div class="entry"><div class="top"><b>A Gravitational IoT-Based Artificial Intelligence Aquaponic Control and Monitoring System</b><span>Allowed Feb 2026</span></div><p>Patent application No. 1/2024/050462</p></div>
+      <div class="entry"><div class="top"><b>A Multimodal Fusion Lightweight Fry Detection Algorithm and Device</b><span>Allowed May 2026</span></div><p>Patent application No. P26JM1NN01455CN</p></div>
+    </div>
+    <div>
+      <h3 style="margin:8px 0 14px">Industrial design and copyrights</h3>
+      <div class="entry"><div class="top"><b>Collapsible Irrigation System Cart</b><span>2023</span></div><p>Industrial Design No. 2023/4738</p></div>
+      <div class="entry"><div class="top"><b>Borrowing Management System</b><span>2025</span></div><p>Copyright No. N2025-198</p></div>
+      <div class="entry"><div class="top"><b>Inventory Management System</b><span>2025</span></div><p>Copyright No. N2025-197</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="education" aria-labelledby="ed-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="ed-h">Education</h2>
+      <div class="entry"><div class="top"><b>Ph.D. in Electronics and Communications Engineering</b><span>2017 – 2020</span></div><p>De La Salle University, Manila. Dissertation: <i>Machine Vision Monitoring and Detection System for Large Farm Activities</i>.</p></div>
+      <div class="entry"><div class="top"><b>M.S. in Electronics and Communications Engineering</b><span>2010 – 2016</span></div><p>De La Salle University, Manila. Thesis: <i>Adaptive Lighting System to Characterize Growth of Crops</i>.</p></div>
+      <div class="entry"><div class="top"><b>B.S. in Electronics and Communications Engineering</b><span>2002 – 2007</span></div><p>De La Salle Lipa, Batangas. Academic Distinction Award.</p></div>
+      <div class="entry"><div class="top"><b>ACM ASEAN School on High-Performance Computing and AI</b><span>2025</span></div><p>ACM and National Supercomputing Centre (NSCC) Singapore.</p></div>
+      <div class="entry"><div class="top"><b>Data Science and Machine Learning: Making Data-Driven Decisions</b><span>2022</span></div><p>Massachusetts Institute of Technology, Institute for Data, Systems, and Society.</p></div>
+    </div>
+    <div>
+      <h2>Appointments and leadership</h2>
+      <div class="entry"><div class="top"><b>Associate Professor, Department of Electronics Engineering</b><span>2024 – present</span></div><p>Batangas State University. Earlier: Assistant Professor (2022 – 2023), Instructor (2013 – 2021).</p></div>
+      <div class="entry"><div class="top"><b>Center Head, Digital Transformation Center</b><span>2024 – present</span></div><p>Directs machine learning and IoT research, mentors faculty in proposal writing and implementation, and manages the Center's R&amp;D portfolio.</p></div>
+      <div class="entry"><div class="top"><b>Center Head, Electronic Systems Research Center</b><span>2021 – 2023</span></div><p>Supported proof-of-concept prototypes, experimental setups, and testing and measurement.</p></div>
+      <div class="entry"><div class="top"><b>Program Chair, Graduate Programs in Electronics Engineering</b><span>2020 – 2022</span></div><p>M.S., Ph.D. and straight M.S.-to-Ph.D. programs.</p></div>
+      <div class="entry"><div class="top"><b>CEO – President, RESET Corp.</b></div><p>Batangas State University technology-commercialization spin-off company.</p></div>
+      <div class="entry"><div class="top"><b>Section Chair for Transportation, Division VII</b><span>2026 – present</span></div><p>National Research Council of the Philippines.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band zone" id="publications" aria-labelledby="pub-h">
+  <div class="wrap">
+    <h2 id="pub-h">Publications</h2>
+    <div class="tools">
+      <label for="q" class="mute small" style="position:absolute;left:-9999px">Search publications</label>
+      <input id="q" type="search" placeholder="Search title, co-author or venue" autocomplete="off">
+      <button class="chip" type="button" data-k="" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-k="J" aria-pressed="false">Journal</button>
+      <button class="chip" type="button" data-k="C" aria-pressed="false">Conference</button>
+      <span class="count" id="pubcount" aria-live="polite"></span>
+    </div>
+    <div id="publist"></div>
+  </div>
+</section>
+
+<section class="band" id="supervision" aria-labelledby="sup-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="sup-h">Thesis and dissertation supervision</h2>
+      <h3 style="margin-bottom:10px">Ph.D. in Electronics Engineering</h3>
+      <ul class="plain">
+        <li>D. Kang – <i>A Spatio-Temporal Sensor Data Fusion Algorithm with Multi-Head Attention for AI-Assisted Fish Feeding Control</i></li>
+        <li>B. Li – <i>0.1 µm Precision of Pneumatic Sensing System using Machine Learning</i></li>
+        <li>Y. Gong – <i>Reliability Analysis of Landing Gear Retraction and Extension Mechanism Based on Principal Component Response Surface Algorithm</i></li>
+        <li>Y. Hong – <i>Intelligent Monitoring System of Physical Bullying Based on Movement Intensity and Clutter</i></li>
+        <li>Q. Qian – <i>Optimization of Neural Network Using Genetic Algorithm for Residential Fire Monitoring System</i></li>
+        <li>W. Zhang – <i>Development of Smoking Behavior Recognition System Based on Deep Learning</i></li>
+        <li>A. V. Chua – <i>Potential of Sentiment Analysis with Translation, Intensifiers, and Negation: A Hybrid Assessment Model</i></li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin:8px 0 10px">Master's</h3>
+      <ul class="plain">
+        <li>M. J. M. Domingo (MSECE) – <i>Sparse Identification for Fractional Order Model Predictive Control</i></li>
+        <li>A. A. M. Gulay (MEng-ECE) – <i>Design and Development of Earthquake Public Address Alarm System (E-PAAS) at Camp Vicente Lim Integrated School</i></li>
+        <li>D. J. B. Araguas (MEng-EE) – <i>Design of Energy Efficient Electrical System for Greenhouse Aquaponics System of the DOST CRADLE ATLANTIS Project</i></li>
+        <li>R. B. B. Florendo (MEng-ECE) – <i>Design and Analysis of Automated Grid-Tie Solar Photovoltaic Classroom Lighting and Ventilation System</i></li>
+      </ul>
+      <h3 style="margin:18px 0 10px">Mentorship</h3>
+      <ul class="plain">
+        <li>Three undergraduate theses in ECE, Mechatronics and Instrumentation &amp; Control Engineering.</li>
+        <li>Young Lifters Program student teams: Hydro-ATLANTIS, DeepBreath and EOS (2024 – 2026).</li>
+        <li>Research proposal writing mentorship for five faculty (2024); IP drafting mentorship (2023 – 2025).</li>
+        <li>Mentor, AI-Rover team, Merit Award, Engineering Innovation Challenge 2022, Singapore.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band zone" id="talks" aria-labelledby="tk-h">
+  <div class="wrap">
+    <h2 id="tk-h">Invited talks and resource speaking</h2>
+    <ul class="plain two" style="display:grid;padding-left:1.1em">
+      <li>“Introduction to Machine Learning Applied to Digital Signal Processing” (lectures) and “Machine Learning for Video Compression” (seminar), University of Lille, France, Dec 2024.</li>
+      <li>“Beyond Borders: Research Collaboration and Mobility Experience,” RDES Capacity-Building Workshop, Batangas State University.</li>
+      <li>“Publish with Purpose: Fostering a Culture of Research Excellence in Graduate Education,” BatStateU Graduate School.</li>
+      <li>“Elevating Your Research: Effective Publication Strategies for Faculty Researchers.”</li>
+      <li>“Transforming and Advancing Research into Groundbreaking Evidence and Technologies for Sustainability,” 2025 RMS Writeshop.</li>
+      <li>AI in education: LEONAIDAS Workshop, Training of Trainers (Jan 19, 2026) and University-Wide Rollout (Jan 23, 2026).</li>
+      <li>Machine learning in satellite image processing and mapping; ISAY Predictive Modeling for Ecological Mapping Training.</li>
+      <li>Detailed Research Proposal Writing Workshop; MATLAB Software Training; Tech BITS: MATLAB in AI.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="service" aria-labelledby="sv-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="sv-h">Service, consultancy and extension</h2>
+      <ul class="plain">
+        <li>Technical Consultant, VIIRS boat detection algorithm, Philippine Space Agency (2022).</li>
+        <li>Technical Consultant, Project iDRIP, DOST CRADLE × Bulacan State University (2022 – 2023).</li>
+        <li>Project Technical Consultant (pro bono), WbM BIOMAS mangrove monitoring, Mindoro State University (2025 – 2026).</li>
+        <li>Resource person, DTI Industry Consultation Workshop on Agriculture and Agro-processing (2024).</li>
+        <li>Evaluator, Occidental Mindoro State College R&amp;D proposal reviews and RDE conferences (2023, 2024, 2026).</li>
+        <li>Peer reviewer for <i>Plant Methods</i>, <i>Frontiers in Oncology</i>, <i>Circuits, Systems, and Signal Processing</i> and IEEE conferences.</li>
+        <li>Technology transfer of collapsible solar power stations to farmers and fisherfolk of Lobo and Rosario, Batangas (2024 – 2025).</li>
+        <li>ATLANTIS and Kapeng Barako farmer trainings (2023 – 2024).</li>
+        <li>Media: “BSU Integrates AI into Aquaponics,” May 22, 2024.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin:8px 0 10px">University committees</h3>
+      <ul class="plain">
+        <li>University Global Rankings Committee (2023 – 2026)</li>
+        <li>Local Research Evaluation Committee, Alangilan Campus (2024 – present)</li>
+        <li>Co-Lead, PhD Startup Research Grant Policy Committee (2024 – 2025)</li>
+        <li>Co-Lead, Executive Course on Engineering Smart Cities Curriculum Committee (2023)</li>
+        <li>Co-Lead, PTC accreditation Criterion 5 task force (2026)</li>
+        <li>Special Administrative Assignment, Center for AI, IoT, and Sustainable Technologies (2025 – 2026)</li>
+        <li>IRCIEST organizing committee (2023, 2025)</li>
+      </ul>
+      <h3 style="margin:18px 0 10px">License and memberships</h3>
+      <ul class="plain">
+        <li>Registered Electronics Engineer, Professional Regulation Commission</li>
+        <li>Senior Member, IEEE</li>
+        <li>Board of Trustees, Mechatronics and Robotics Society of the Philippines, Batangas Chapter</li>
+        <li>National Research Council of the Philippines · Institute of Electronics Engineers of the Philippines · International Association of Engineers</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band zone" id="gallery" aria-labelledby="gal-h" hidden>
+  <div class="wrap">
+    <h2 id="gal-h">Gallery</h2>
+    <div class="gal" id="galgrid"></div>
+  </div>
+</section>
+</main>
+
+<dialog id="lb" aria-label="Photo viewer">
+  <img id="lbimg" alt="">
+  <div class="bar"><span id="lbcap"></span><span><button type="button" id="lbprev">Previous</button> <button type="button" id="lbnext">Next</button> <button type="button" id="lbclose">Close</button></span></div>
+</dialog>
+
+<footer class="band" id="contact">
+  <div class="wrap two">
+    <div>
+      <h2>Contact</h2>
+      <p>For research collaboration, speaking or student supervision, write to me at either address.</p>
+    </div>
+    <div>
+      <p><a href="mailto:antonlouise.deocampo@g.batstate-u.edu.ph">antonlouise.deocampo@g.batstate-u.edu.ph</a><br><a href="mailto:antonlouise.deocampo@fulbrightmail.org">antonlouise.deocampo@fulbrightmail.org</a></p>
+      <p>Digital Transformation Center, Batangas State University – The National Engineering University, Alangilan, Batangas City, Philippines</p>
+      <p class="small">Publication records compiled from Scopus, ORCID, OpenAlex and IEEE Xplore. Updated December 2026.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+/* Gallery photos: put image files in the gallery/ folder and list them here, newest first.
+   Example: {src:"gallery/fulbright-2026.jpg", caption:"Fulbright pre-departure orientation, Manila", year:2026} */
+const GALLERY = [];
+
+const AWARDS = [
+  [2026,"Fulbright Visiting Scholar Award","Philippine-American Educational Foundation / Institute of International Education"],
+  [2025,"Best Paper and Best Presenter","IEEE HNICEM 2025, Cebu, Philippines"],
+  [2025,"Séjour Scientifique de Haut Niveau (SSHN) Fellowship","Embassy of France to the Philippines and Micronesia"],
+  [2025,"Best Presenter, Project ATLANTIS II","Batangas State University Agency In-House Review"],
+  [2024,"Future Science Leaders","National Academy of Science and Technology (NAST PHL)"],
+  [2024,"Best Presenter","IEEE ICICoS 2024, Semarang, Indonesia"],
+  [2023,"LUNDUYAN recognition","DOST Technology Application and Promotion Institute (DOST-TAPI)"],
+  [2023,"120 Significant Researches of the University","Project BARAKO; Collapsible and Movable Solar Power Station for Irrigation Systems, Batangas State University"],
+  [2022,"Mentor, AI-Rover team, Merit Award (University Category)","Engineering Innovation Challenge 2022, Singapore"]
+];
+
+const PROJECTS = [
+  ["AmnioSCAN: amniotic fluid detector using smartphone-integrated minimicroscopy with AI-assisted image processing","DOST-PCHRD","Project Leader","2027 – 2029","4,999,343"],
+  ["Hybrid vision transformer with extreme learning machines for list decoding in error-prone transmission systems","IEMN, France (SSHN)","Researcher","2025","≈ 440,000"],
+  ["ATLANTIS: IoT-based AI aquaponic control and monitoring system for greenhouse aquaponics (Phases 1–2)","DOST-PCAARRD / DOST CRADLE","Project Leader","2022 – 2025","4,999,372"],
+  ["Collapsible mobile power station for farms (commercial-ready prototype)","DOST SPRINGBOARD and TECHNICOM","Project Leader","2022 – 2024","3,554,158"],
+  ["Solar-powered mobile irrigation system for rice paddy in Lobo, Batangas","Batangas State University","Project Leader","2021 – 2022","298,500"],
+  ["BARAKO: revitalization of the Kapeng Barako industry, Smart Demo Farm","DA-Bureau of Agricultural Research","Component Lead","2020 – 2024","8,316,327"],
+  ["LEONAIDAS: learning enhancement and optimization using AI and data analytics","Batangas State University","Module Lead","2025 – 2027","6,830,000"],
+  ["ISAY: predictive mapping of seagrass and coral reefs with blue carbon yield analysis","Batangas State University","Project Staff","2025 – 2026","1,956,088"],
+  ["In-field EIS module for lifetime degradation analysis of EV batteries in a swapping network","Batangas State University with SunEtrike","Project Staff","2025 – 2027","1,538,968"],
+  ["SINAG: automated maskless PCB patterning using UV light","Batangas State University","Project Staff","2024 – 2026","737,680"],
+  ["Smart Farming: applications of machine vision in agriculture","De La Salle University and DOST","Researcher","2018 – 2020","625,000"]
+];
+
+/* Generated from publications.tex. k: J journal, C conference */
+const PUBS=[{"k":"J","y":2026,"a":"A. L. P. De Ocampo, D. Kang, Y. Yang, R. G. B. Sangalang, A. Chua, and O. L. J. A. Jose","t":"AquaGPT: A Multimodal Transformer Framework with Expert Knowledge Embedding for Intelligent Feeding Management in Aquaponics","v":"Annals of Agri-bio Research, 2026","l":"https://doi.org/10.53941/agrbio.2026.100004","doi":"10.53941/agrbio.2026.100004"},
+{"k":"J","y":2026,"a":"B. Li, A. L. P. De Ocampo, A. V. Chua, O. L. J. A. Jose, and R. G. B. Sangalang","t":"Edge-deployable residual-domain AE-CFAR for robust multi-target detection in automotive frequency-modulated continuous-wave (FMCW) radar","v":"Signal, Image and Video Processing (Springer), vol. 20, no. 8, 2026","l":"https://doi.org/10.1007/s11760-026-05489-x","doi":"10.1007/s11760-026-05489-x"},
+{"k":"J","y":2026,"a":"D. Kang, Y. Yang, and A. L. P. De Ocampo","t":"Evaluation of RGB Imaging and a Two-Stage Machine Learning Pipeline for SPAD-Based Relative Chlorophyll Estimation in Controlled-Environment","v":"Annals of Agri-bio Research, 2026","l":"https://doi.org/10.53941/agrbio.2026.100010","doi":"10.53941/agrbio.2026.100010"},
+{"k":"J","y":2026,"a":"X. Su, A. V. Chua, A. L. P. De Ocampo, R. G. B. Sangalang, O. L. J. A. Jose, and D. Kang","t":"Non-intrusive appliance health monitoring and remaining useful life prediction using a DRN-transformer model","v":"Mathematical Models in Engineering, vol. 12, no. 2, pp. 125–146, Jun. 2026","l":"https://doi.org/10.21595/mme.2026.25565","doi":"10.21595/mme.2026.25565"},
+{"k":"J","y":2026,"a":"B. Li, J. Li, and A. L. P. De Ocampo","t":"Pneumatic Measurement System Design Based on Resource-constrained Controller","v":"IEEE Open Journal of Instrumentation and Measurement, 2026","l":"https://doi.org/10.1109/ojim.2026.3709422","doi":"10.1109/ojim.2026.3709422"},
+{"k":"J","y":2026,"a":"Y. Gong and A. L. P. De Ocampo","t":"Reliability analysis of aircraft landing gear retraction and extension mechanism based on coupled dual-extreme value response surface method","v":"Mathematical Models in Engineering, vol. 12, no. 3, pp. 356–370, Sep. 2026","l":"https://doi.org/10.21595/mme.2026.26143","doi":"10.21595/mme.2026.26143"},
+{"k":"J","y":2025,"a":"L. Bo, A. L. P. De Ocampo, and P. Xiaoliang","t":"Design And Performance Optimization Of A Deep Learning-Based Fourth-Order Fitting Algorithm For Pneumatic Measurement Instruments","v":"International Journal of Environmental Sciences, 2025","l":"https://doi.org/10.64252/xb01j997","doi":"10.64252/xb01j997"},
+{"k":"J","y":2025,"a":"A. L. P. De Ocampo","t":"Dynamic Coefficient Triangular Greenness Index for Aerial Phenotyping in a Liberica Coffee Farm","v":"Revue Internationale de Géomatique, vol. 34, no. 1, pp. 731–749, 2025","l":"https://doi.org/10.32604/rig.2025.066185","doi":"10.32604/rig.2025.066185"},
+{"k":"J","y":2025,"a":"Y. Hong, A. L. P. De Ocampo, W. Tan, M. Zhong, and S. Li","t":"The Research on Optimization of Laser-Arc Hybrid Welding Process Parameters Based on Neural Networks for Maximum Tensile Strength of Weld Joint","v":"Soldagem & Inspeção, vol. 30, 2025","l":"https://doi.org/10.1590/0104-9224/si30.13","doi":"10.1590/0104-9224/si30.13"},
+{"k":"J","y":2024,"a":"A. L. P. De Ocampo and F. J. P. Montalbo","t":"A multi-vision monitoring framework for simultaneous real-time unmanned aerial monitoring of farmer activity and crop health","v":"Smart Agricultural Technology (Elsevier), vol. 8, art. 100466, Aug. 2024","l":"https://doi.org/10.1016/j.atech.2024.100466","doi":"10.1016/j.atech.2024.100466"},
+{"k":"J","y":2024,"a":"A. L. P. De Ocampo","t":"Boat Detection Using Visible Infrared Imaging Radiometer Suite in Philippine Waters","v":"Mindanao Journal of Science and Technology, vol. 22, no. 2, Dec. 2024","l":"https://doi.org/10.61310/mjst.v22i2.2179","doi":"10.61310/mjst.v22i2.2179"},
+{"k":"J","y":2024,"a":"","t":"Detection method of electric vehicle charging pile space holder based on deep learning","v":"Revista Ibérica de Sistemas e Tecnologias de Informação (RISTI), no. E72, pp. 694–709, Aug. 2024","l":"https://www.risti.xyz/issues/ristie72.pdf","doi":""},
+{"k":"J","y":2024,"a":"R. Zhang, J. S. Sarmiento, A. L. P. De Ocampo, and R. Hernandez","t":"Fruit and vegetable self-billing system based on image recognition","v":"Data & Metadata, vol. 3, 2024","l":"https://doi.org/10.56294/dm2024.397","doi":"10.56294/dm2024.397"},
+{"k":"J","y":2024,"a":"Y. Hong, A. L. P. De Ocampo, W. Tan, M. Zhong, and S. Li","t":"The Prediction of Laser-Arc Hybrid Welding Bead Shape Basing On Multiple Population Genetic Algorithm and Neural Networks","v":"Soldagem & Inspeção, vol. 29, 2024","l":"https://doi.org/10.1590/0104-9224/si29.12","doi":"10.1590/0104-9224/si29.12"},
+{"k":"J","y":2024,"a":"H. Sun, F. S. Caluyo, A. L. P. De Ocampo, R. Hernandez, and J. Sarmiento","t":"Urban energy management system based on intelligent linker","v":"Salud, Ciencia y Tecnología, vol. 4, 2024","l":"https://doi.org/10.56294/saludcyt2024.915","doi":"10.56294/saludcyt2024.915"},
+{"k":"J","y":2023,"a":"J. A. Macalalad, S. F. Robiso, J. M. T. Opiña, V. G. G. Mendoza, A. L. P. De Ocampo, and R. D. Maalihan","t":"Conductive Filament Composites from Waste Battery Rod-Derived Exfoliated Graphite for Fused Deposition Modeling 3D Printing: A Two-Level Factorial Design Optimization Study","v":"Materials Science Forum, vol. 1090, pp. 23–28, 2023","l":"https://doi.org/10.4028/p-ll5i2t","doi":"10.4028/p-ll5i2t"},
+{"k":"J","y":2023,"a":"A. J. M. Adoptante, A. M. M. Baes, J. C. A. Catilo, P. K. L. Lucero, A. L. P. De Ocampo, A. S. Alon, and R. M. Dellosa","t":"Spoken-digit classification using artificial neural network","v":"ASEAN Engineering Journal, vol. 13, no. 1, pp. 93–99, 2023","l":"https://doi.org/10.11113/aej.v13.18388","doi":"10.11113/aej.v13.18388"},
+{"k":"J","y":2022,"a":"A. M. M. Baes, A. J. M. Adoptante, J. C. A. Catilo, P. K. L. Lucero, J. F. Peralta, and A. L. P. De Ocampo","t":"A Novel Screening Tool System for Depressive Disorders using Social Media and Artificial Neural Network","v":"International Journal of Intelligent Systems and Applications in Engineering, 2022","l":"https://doi.org/10.18201/ijisae.2022.274","doi":"10.18201/ijisae.2022.274"},
+{"k":"J","y":2022,"a":"A. L. P. De Ocampo, A. Manalo, M. J. Silva, A. K. Villanueva, and R. B. Florendo","t":"Classification and Percent Severity of Pechay Damage Caused by Cutworm (Spodoptera litura)","v":"The Philippine journal of science, 2022","l":"https://doi.org/10.56899/151.04.02","doi":"10.56899/151.04.02"},
+{"k":"J","y":2022,"a":"A. L. P. De Ocampo and D. G. D. Ronquillo","t":"Hybrid Lighting System for Indoor Crop Production","v":"Mindanao Journal of Science and Technology, 2022","l":"https://doi.org/10.61310/mndjsteect.1095.22","doi":"10.61310/mndjsteect.1095.22"},
+{"k":"J","y":2020,"a":"","t":"Automated feature extraction via deep neural network for support vector machine classifier applied in UAV-based human detection","v":"Science and Engineering Journal (SciEnggJ), 2020","l":"https://doi.org/10.54645/2020132IIU-81","doi":"10.54645/2020132IIU-81"},
+{"k":"J","y":2020,"a":"A. L. P. De Ocampo, A. A. Bandala, and E. P. Dadios","t":"Gabor-enhanced histogram of oriented gradients for human presence detection applied in aerial monitoring","v":"International Journal of Advances in Intelligent Informatics, 2020","l":"https://doi.org/10.26555/ijain.v6i3.514","doi":"10.26555/ijain.v6i3.514"},
+{"k":"J","y":2020,"a":"","t":"Vision-based human activity recognition via dispersion measures of spatiotemporal features","v":"Science and Engineering Journal (SciEnggJ), 2020","l":"https://doi.org/10.54645/2020132MFA-67","doi":"10.54645/2020132MFA-67"},
+{"k":"J","y":2019,"a":"A. L. P. De Ocampo and E. P. Dadios","t":"Radial greed algorithm with rectified chromaticity for anchorless region proposal applied in aerial surveillance","v":"International Journal of Advances in Intelligent Informatics, 2019","l":"https://doi.org/10.26555/ijain.v5i3.426","doi":"10.26555/ijain.v5i3.426"},
+{"k":"J","y":2017,"a":"A. L. P. De Ocampo","t":"Development of Data Acquisition Model for Daily Light Integral Measurement","v":"Asia Pacific Higher Education Research Journal, 2017","l":"https://doi.org/10.56278/apherj.v4i2.559","doi":"10.56278/apherj.v4i2.559"},
+{"k":"C","y":2026,"a":"Y. Wu, Z. Wang, M. Yi, and A. L. P. De Ocampo","t":"A Geo-Semantic-Thermal Digital Twin Prototype for Raster-Derived Building-Attributed Urban Heat Visualization in Shanghai","v":"Proc. International Conference on Artificial Intelligence and Electromechanical Automation (AIEA), 2026","l":"https://doi.org/10.1109/aiea70743.2026.11632350","doi":"10.1109/aiea70743.2026.11632350"},
+{"k":"C","y":2026,"a":"","t":"Assessment and optimization of open-source embedding models for code-switched Tagalog-English retrieval augmented generation pipelines","v":"ACM conference proceedings, 2026","l":"https://doi.org/10.1145/3841358.3841368","doi":"10.1145/3841358.3841368"},
+{"k":"C","y":2026,"a":"Y. Yang, D. Kang, and A. L. P. De Ocampo","t":"CMOS Image Illumination Compensation Algorithm in Chlorophyll Estimates using RGB Imaging","v":"Proc. International Conference on Sensors and Information Technology (ICSI), 2026","l":"https://doi.org/10.1109/icsi70302.2026.11544486","doi":"10.1109/icsi70302.2026.11544486"},
+{"k":"C","y":2026,"a":"A. L. P. De Ocampo, F. Coudoux, S. Coulombe, and P. Corlay","t":"Extreme Learning Machine Ensemble for Deep Learning-based List Decoding in Error-prone Video Transmission Systems","v":"Proc. IEEE Int. Conf. on Multimedia Information Processing and Retrieval (MIPR), 2026","l":"https://doi.org/10.1109/mipr70517.2026.00018","doi":"10.1109/mipr70517.2026.00018"},
+{"k":"C","y":2026,"a":"S. Wei, H. Liao, and A. L. P. De Ocampo","t":"Intelligent Warehouse Path Planning Using an Enhanced Artificial Swarm Algorithm","v":"Proc. International Conference on Sensors and Information Technology (ICSI), 2026","l":"https://doi.org/10.1109/icsi70302.2026.11544797","doi":"10.1109/icsi70302.2026.11544797"},
+{"k":"C","y":2026,"a":"Y. Mei, R. G. B. Sangalang, and A. L. P. De Ocampo","t":"Lightweight Edge Deployment of a Coastal Urban Heat Island Prediction Model on Jetson TX2","v":"Proc. International Conference on Artificial Intelligence and Electromechanical Automation (AIEA), 2026","l":"https://doi.org/10.1109/aiea70743.2026.11632516","doi":"10.1109/aiea70743.2026.11632516"},
+{"k":"C","y":2026,"a":"D. Kang, X. Su, Y. Yang, M. D. Eje, J. C. Aggari, and A. L. P. De Ocampo","t":"MF-YOLO: A Multi-Modal Fusion and Lightweight Fish Fry Detection Algorithm","v":"Proc. International Conference on Sensors and Information Technology (ICSI), 2026","l":"https://doi.org/10.1109/icsi70302.2026.11544613","doi":"10.1109/icsi70302.2026.11544613"},
+{"k":"C","y":2026,"a":"B. Li, J. Li, and A. L. P. De Ocampo","t":"Pneumatic Measurement System Design Based on Resource-constrained Controller","v":"Proc. International Conference on Sensors and Information Technology (ICSI), 2026","l":"https://doi.org/10.1109/icsi70302.2026.11545098","doi":"10.1109/icsi70302.2026.11545098"},
+{"k":"C","y":2026,"a":"Z. Wang, Y. Wu, M. Yi, R. G. B. Sangalang, and A. L. P. De Ocampo","t":"Surrogate Assisted Geospatial Thermal Workflow for Urban Retrofit Screening","v":"Proc. International Conference on Artificial Intelligence and Electromechanical Automation (AIEA), 2026","l":"https://doi.org/10.1109/aiea70743.2026.11633114","doi":"10.1109/aiea70743.2026.11633114"},
+{"k":"C","y":2026,"a":"B. Xiao, X. Xie, and A. L. P. De Ocampo","t":"TransDefect-Sim: A Traceable Framework for Video Degradation Modeling and Propagation Analysis","v":"Proc. International Conference on Artificial Intelligence and Electromechanical Automation (AIEA), 2026","l":"https://doi.org/10.1109/aiea70743.2026.11632302","doi":"10.1109/aiea70743.2026.11632302"},
+{"k":"C","y":2025,"a":"L. Jia and A. L. P. De Ocampo","t":"Design and development of greeting card pasting rhinestone machine based on visual positioning","v":"Proc. SPIE, 2025","l":"https://doi.org/10.1117/12.3075608","doi":"10.1117/12.3075608"},
+{"k":"C","y":2025,"a":"W. zhang and A. L. P. De Ocampo","t":"Detection of smoking behavior by identifying cigarettes and key action features using YOLO algorithm","v":"Proc. SPIE, 2025","l":"https://doi.org/10.1117/12.3075841","doi":"10.1117/12.3075841"},
+{"k":"C","y":2025,"a":"M. D. E. Baynas and A. L. P. De Ocampo","t":"Integrated Monitoring System for Mangrove Habitat based on Machine-Vision Technologies","v":"Proc. IEEE International Conference on Consumer Electronics - Taiwan (ICCE-Taiwan), 2025","l":"https://doi.org/10.1109/icce-taiwan66881.2025.11208103","doi":"10.1109/icce-taiwan66881.2025.11208103"},
+{"k":"C","y":2025,"a":"J. E. S. Macaraeg, J. C. M. Perez, F. L. J. Olivar, D. G. D. Ronquillo, Q. Tran, and A. L. P. De Ocampo","t":"Integration of Boosting Algorithms for Freezing of Gait Analysis in the Assessment and Prediction of Parkinson's Disease","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2025","l":"https://doi.org/10.1109/hnicem69498.2025.11569058","doi":"10.1109/hnicem69498.2025.11569058"},
+{"k":"C","y":2025,"a":"W. Zheng, L. Wang, and A. L. P. De Ocampo","t":"Optimizing ANN structures for nonlinear system modeling in control engineering","v":"Proc. SPIE, 2025","l":"https://doi.org/10.1117/12.3082100","doi":"10.1117/12.3082100"},
+{"k":"C","y":2025,"a":"P. Liang and A. L. P. De Ocampo","t":"Quantum Computing and Machine Learning for EEG Signal Denoising: A Review","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2025","l":"https://doi.org/10.1109/hnicem69498.2025.11569251","doi":"10.1109/hnicem69498.2025.11569251"},
+{"k":"C","y":2025,"a":"P. K. L. Lucero, J. M. Amboy, M. C. Dilay, G. B. Barte, A. L. Salvador, and A. L. P. De Ocampo","t":"Recent Applications of Face Recognition in the Finance Industry: A Literature Survey","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2025","l":"https://doi.org/10.1109/hnicem69498.2025.11569267","doi":"10.1109/hnicem69498.2025.11569267"},
+{"k":"C","y":2025,"a":"A. J. M. Adoptante, J. F. Peralta, L. Villaverde, R. G. B. Sangalang, O. L. J. A. Jose, and A. L. P. De Ocampo","t":"Speech Recognition for Syllabary Dialects and Foreign Languages Used in the Philippines","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2025","l":"https://doi.org/10.1109/hnicem69498.2025.11569262","doi":"10.1109/hnicem69498.2025.11569262"},
+{"k":"C","y":2025,"a":"P. Liang and A. L. P. De Ocampo","t":"TFL: A Hybrid Time-Frequency Loss Function for Robust EEG Signal Denoising","v":"Proc. IEEE Workshop on Signal Processing Systems (SiPS), 2025","l":"https://doi.org/10.1109/sips66314.2025.11261228","doi":"10.1109/sips66314.2025.11261228"},
+{"k":"C","y":2025,"a":"R. G. B. Sangalang, L. J. R. Perucho, Q. R. A. Amargo, F. L. C. Castillo, L. D. Delen, and A. L. P. De Ocampo","t":"VisioAccelerAI: Field Programmable Gate Array Accelerated Real-time Face Recognition System","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2025","l":"https://doi.org/10.1109/hnicem69498.2025.11569202","doi":"10.1109/hnicem69498.2025.11569202"},
+{"k":"C","y":2024,"a":"H. Yu, R. M. Hernandez, and A. L. P. De Ocampo","t":"Attention-Based Spectral Gain Modifications Applied to Speech Noise Suppression","v":"Proc. International Conference on Computer Engineering, Network, and Intelligent Multimedia (CENIM), 2024","l":"https://doi.org/10.1109/cenim64038.2024.10882634","doi":"10.1109/cenim64038.2024.10882634"},
+{"k":"C","y":2024,"a":"C. Zhenyang, F. S. Caluyo, A. L. P. De Ocampo, R. Hernandez, and J. S. Sarmiento","t":"Badminton Service Foul System based on machine vision","v":"Salud Ciencia y Tecnología - Serie de Conferencias, 2024","l":"https://doi.org/10.56294/sctconf2024.760","doi":"10.56294/sctconf2024.760"},
+{"k":"C","y":2024,"a":"F. J. P. Montalbo, L. P. Palad, R. C. Castillo, K. I. Marasigan, and A. L. P. De Ocampo","t":"CT Scan Liver and Liver Tumor 2D Segmentation: A Deep Learning Review and Empirical Analysis","v":"Proc. IEEE 12th Conf. on Systems, Process & Control (ICSPC), pp. 35–40, 2024","l":"https://doi.org/10.1109/icspc63060.2024.10862188","doi":"10.1109/icspc63060.2024.10862188"},
+{"k":"C","y":2024,"a":"H. Sun, F. S. Caluyo, R. Hernandez, and A. L. P. De Ocampo","t":"Design of the Intelligent Linker Control System Based on 5G Technology","v":"Proc. Int. Conf. on Computer and Communications (ICCC), pp. 2238–2242, 2024","l":"https://doi.org/10.1109/iccc62609.2024.10941947","doi":"10.1109/iccc62609.2024.10941947"},
+{"k":"C","y":2024,"a":"W. zhang, A. L. P. De Ocampo, and R. Hernandez","t":"Detection of Smoking Behaviors Using Human Key Points and YOLOv8","v":"Proc. IEEE Cyber Science and Technology Congress (CyberSciTech), pp. 335–340, 2024","l":"https://doi.org/10.1109/cyberscitech64112.2024.00059","doi":"10.1109/cyberscitech64112.2024.00059"},
+{"k":"C","y":2024,"a":"A. L. P. De Ocampo, R. Briones, M. Panganiban, H. Bañados, M. D. Eje, M. Garcia, and M. J. M. Domingo","t":"Dual-Sense Irrigation System Using Infused Weather and Soil Data for Efficient Water Management","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2024","l":"https://doi.org/10.1109/hnicem64917.2024.11258796","doi":"10.1109/hnicem64917.2024.11258796"},
+{"k":"C","y":2024,"a":"Q. Qi, A. L. P. De Ocampo, Y. Hong, and R. M. Hernandez","t":"Flame Recognition System Based on GMD Feature Data","v":"Proc. 7th Int. Conf. on Mechatronics and Computer Technology Engineering (MCTE), pp. 1364–1371, 2024","l":"https://doi.org/10.1109/mcte62870.2024.11117672","doi":"10.1109/mcte62870.2024.11117672"},
+{"k":"C","y":2024,"a":"Y. Hong and A. L. P. De Ocampo","t":"Human Head Detection Based on Coefficient of Roundness and Ratio of Continuous Curvature","v":"Proc. 7th Int. Conf. on Mechatronics and Computer Technology Engineering (MCTE), pp. 476–481, 2024","l":"https://doi.org/10.1109/mcte62870.2024.11117655","doi":"10.1109/mcte62870.2024.11117655"},
+{"k":"C","y":2024,"a":"A. L. P. De Ocampo, A. S. Alon, F. J. P. Montalbo, J. R. Macalisang, and J. C. Aggari","t":"Intelligent Control for Automated Fish Feeding System in an Aquaponic Environment","v":"Proc. 7th Int. Conf. on Informatics and Computational Sciences (ICICoS), Semarang, Indonesia, pp. 273–278, 2024","l":"https://doi.org/10.1109/icicos62600.2024.10636920","doi":"10.1109/icicos62600.2024.10636920"},
+{"k":"C","y":2024,"a":"X. Zhang, J. S. Sarmiento, A. L. P. De Ocampo, and R. Hernandez","t":"Object detection and state analysis of pigs by deep learning in pig breeding","v":"Salud Ciencia y Tecnología - Serie de Conferencias, 2024","l":"https://doi.org/10.56294/sctconf2024.1211","doi":"10.56294/sctconf2024.1211"},
+{"k":"C","y":2024,"a":"M. D. E. Baynas, A. L. P. De Ocampo, and R. G. B. Sangalang","t":"Power Supply for Submerged Camera as Applied to Environmental Monitoring","v":"Proc. IEEE 17th Int. Symp. on Embedded Multicore/Many-core Systems-on-Chip (MCSoC), pp. 310–316, 2024","l":"https://doi.org/10.1109/mcsoc64144.2024.00058","doi":"10.1109/mcsoc64144.2024.00058"},
+{"k":"C","y":2024,"a":"R. Zhang, J. S. Sarmiento, A. L. P. De Ocampo, and R. Hernandez","t":"Research on fresh image recognition algorithms based on machine learning","v":"Salud Ciencia y Tecnología - Serie de Conferencias, 2024","l":"https://doi.org/10.56294/sctconf2024.698","doi":"10.56294/sctconf2024.698"},
+{"k":"C","y":2024,"a":"M. J. M. Domingo, M. D. Eje, and A. L. P. De Ocampo","t":"Sparse Identification for Fractional Order System Model in Collapsible Solar Power Stations","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2024","l":"https://doi.org/10.1109/hnicem64917.2024.11258731","doi":"10.1109/hnicem64917.2024.11258731"},
+{"k":"C","y":2023,"a":"A. L. P. De Ocampo, A. S. Alon, G. F. D. Apolinario, D. J. D. Lopez, M. C. Vena, J. V. Taylar, J. Sarmiento, and E. D. Festijo","t":"Comparative studies on different time series models for wind power generation forecasting","v":"Proc. IEEE Conference on Energy Conversion, 2023","l":"https://doi.org/10.1109/cencon58932.2023.10368926","doi":"10.1109/cencon58932.2023.10368926"},
+{"k":"C","y":2023,"a":"J. J. F. Montañez and A. L. P. De Ocampo","t":"Coupled Finite Element Method-Boundary Element Method on Microstrip Transmission Line","v":"Proc. IEEE Region 10 Symposium (TENSYMP), 2023","l":"https://doi.org/10.1109/tensymp55890.2023.10223657","doi":"10.1109/tensymp55890.2023.10223657"},
+{"k":"C","y":2023,"a":"A. L. P. De Ocampo","t":"Haar-CNN Cascade for Facial Expression Recognition","v":"Proc. International Electrical Engineering Congress (iEECON), 2023","l":"https://doi.org/10.1109/ieecon56657.2023.10126902","doi":"10.1109/ieecon56657.2023.10126902"},
+{"k":"C","y":2023,"a":"A. L. P. De Ocampo, M. J. M. Domingo, J. M. Malinao, and M. D. Eje","t":"Implementation of a Collapsible Solar Power Station for Farm Irrigation","v":"Proc. IEEE Conference on Energy Conversion, 2023","l":"https://doi.org/10.1109/cencon58932.2023.10369714","doi":"10.1109/cencon58932.2023.10369714"},
+{"k":"C","y":2023,"a":"A. L. P. De Ocampo","t":"Normalized Difference Vegetation Index (NDVI) Estimation based on Filter Augmented Imaging","v":"Proc. International Electrical Engineering Congress (iEECON), 2023","l":"https://doi.org/10.1109/ieecon56657.2023.10126616","doi":"10.1109/ieecon56657.2023.10126616"},
+{"k":"C","y":2023,"a":"J. M. Amboy, B. M. F. Y. Jeco, A. L. P. De Ocampo, and Y. Okada","t":"Optimization of the Dip Coating Parameters for Depositing Cesium Lead Halide Perovskite Quantum Dot Films on Gallium Arsenide Substrates","v":"Proc. International Electrical Engineering Congress (iEECON), 2023","l":"https://doi.org/10.1109/ieecon56657.2023.10126959","doi":"10.1109/ieecon56657.2023.10126959"},
+{"k":"C","y":2023,"a":"F. J. P. Montalbo, L. R. T. Hernandez, L. P. Palad, R. C. Castillo, A. S. Alon, and A. L. P. De Ocampo","t":"Performance Analysis of Lightweight Vision Transformers and Deep Convolutional Neural Networks in Detecting Brain Tumors in MRI Scans: An Empirical Approach","v":"Proc. Int. Conf. on Biomedical Imaging, Signal Processing (ICBSP), ACM, 2023","l":"https://doi.org/10.1145/3634875.3634878","doi":"10.1145/3634875.3634878"},
+{"k":"C","y":2023,"a":"A. V. Chua and A. L. P. De Ocampo","t":"Sentiment Analysis with Translation, Intensifier, and Negation: A Hybrid Assessment Model","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2023","l":"https://doi.org/10.1109/hnicem60674.2023.10589230","doi":"10.1109/hnicem60674.2023.10589230"},
+{"k":"C","y":2023,"a":"M. J. M. Domingo and A. L. P. De Ocampo","t":"Sparse Identification for Fractional Order Systems","v":"Conference paper, 2023","l":"https://doi.org/10.12785/src/1570966802","doi":"10.12785/src/1570966802"},
+{"k":"C","y":2022,"a":"F. D. Reyes, A. L. P. De Ocampo, and M. D. Eje","t":"Design of Solar-powered Irrigation System based on Penman-Monteith Model","v":"Proc. International Conference on Smart Generation Computing, Communication and Networking (SMART GENCON), 2022","l":"https://doi.org/10.1109/smartgencon56628.2022.10084132","doi":"10.1109/smartgencon56628.2022.10084132"},
+{"k":"C","y":2022,"a":"A. L. P. De Ocampo, A. M. M. Baes, and D. G. D. Ronquillo","t":"Non-Intrusive Load Monitoring and Forecasting for Home Appliances using Artificial Intelligence – A Review","v":"Proc. International Conference on Smart Generation Computing, Communication and Networking (SMART GENCON), 2022","l":"https://doi.org/10.1109/smartgencon56628.2022.10084310","doi":"10.1109/smartgencon56628.2022.10084310"},
+{"k":"C","y":2019,"a":"A. L. P. De Ocampo, A. A. Bandala, and E. P. Dadios","t":"Estimation of Triangular Greenness Index for Unknown PeakWavelength Sensitivity of CMOS-acquired Crop Images","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2019","l":"https://doi.org/10.1109/hnicem48295.2019.9072796","doi":"10.1109/hnicem48295.2019.9072796"},
+{"k":"C","y":2018,"a":"A. L. P. De Ocampo, A. A. Bandala, and E. P. Dadios","t":"Coverage Path Planning on Multi-Depot, Fuel Constraint UAV Missions for Smart Farm Monitoring","v":"Proc. IEEE TENCON Spring Conference, 2018","l":"https://doi.org/10.1109/tenconspring.2018.8691955","doi":"10.1109/tenconspring.2018.8691955"},
+{"k":"C","y":2018,"a":"J. V. T. Arias, P. J. L. Eguia, N. T. H., C. Z. M. Lacorte, and A. L. P. De Ocampo","t":"Gyroscopic Stabilizer for 3D Mapping Device on Unmanned Ground Vehicle","v":"Proc. IEEE Region 10 Conference (TENCON), 2018","l":"https://doi.org/10.1109/tencon.2018.8650057","doi":"10.1109/tencon.2018.8650057"},
+{"k":"C","y":2018,"a":"A. L. P. De Ocampo and E. P. Dadios","t":"Mobile Platform Implementation of Lightweight Neural Network Model for Plant Disease Detection and Recognition","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2018","l":"https://doi.org/10.1109/hnicem.2018.8666365","doi":"10.1109/hnicem.2018.8666365"},
+{"k":"C","y":2017,"a":"A. L. P. De Ocampo and E. P. Dadios","t":"Energy cost optimization in irrigation system of smart farm by using genetic algorithm","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2017","l":"https://doi.org/10.1109/hnicem.2017.8269497","doi":"10.1109/hnicem.2017.8269497"},
+{"k":"C","y":2017,"a":"R. G. de Luna, R. G. Baldovino, E. K. A. Cotoco, A. L. P. De Ocampo, I. C. Valenzuela, A. B. Culaba, and E. P. D. Gokongwei","t":"Identification of philippine herbal medicine plant leaf using artificial neural network","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2017","l":"https://doi.org/10.1109/hnicem.2017.8269470","doi":"10.1109/hnicem.2017.8269470"},
+{"k":"C","y":2017,"a":"R. M. Santiago, A. L. P. De Ocampo, A. T. Ubando, A. A. Bandala, and E. P. Dadios","t":"Path planning for mobile robots using genetic algorithm and probabilistic roadmap","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2017","l":"https://doi.org/10.1109/hnicem.2017.8269498","doi":"10.1109/hnicem.2017.8269498"},
+{"k":"C","y":2017,"a":"I. C. Valenzuela, J. C. V. Puno, A. A. Bandala, R. G. Baldovino, R. G. de Luna, A. L. P. De Ocampo, J. L. Cuello, and E. P. Dadios","t":"Quality assessment of lettuce using artificial neural network","v":"Proc. IEEE Int. Conf. on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management (HNICEM), 2017","l":"https://doi.org/10.1109/hnicem.2017.8269506","doi":"10.1109/hnicem.2017.8269506"}];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+
+$("awardlist").innerHTML = AWARDS.map(([y,t,o]) => `<li><span class="yr">${y}</span><div><b>${esc(t)}</b><br><span class="mute">${esc(o)}</span></div></li>`).join("");
+
+$("projrows").innerHTML = PROJECTS.map(p => `<tr><td data-l="Project">${esc(p[0])}</td><td data-l="Funder">${esc(p[1])}</td><td data-l="Role">${esc(p[2])}</td><td class="num" data-l="Years">${esc(p[3])}</td><td class="num" data-l="Budget (PHP)">${esc(p[4])}</td></tr>`).join("");
+
+/* Stem plot of papers per year */
+const years = [];
+for (let y = 2017; y <= 2026; y++) years.push(y);
+const cnt = k => years.map(y => PUBS.filter(p => p.y === y && p.k === k).length);
+const J = cnt("J"), C = cnt("C");
+const s = $("stemsvg");
+const draw = () => {
+  const W = s.clientWidth, H = s.clientHeight;
+  if (!W || !H) return;
+  const m = {l: 34, r: 12, t: 24, b: 30};
+  const max = Math.max(...J, ...C);
+  const top = Math.ceil(max / 5) * 5;
+  const pw = W - m.l - m.r, ph = H - m.t - m.b;
+  const step = pw / years.length;
+  const x = i => m.l + step * (i + .5);
+  const yv = v => m.t + ph - (v / top) * ph;
+  const off = Math.min(9, step * .16);
+  const narrow = W < 520;
+  let g = "";
+  for (let v = 0; v <= top; v += 5) {
+    g += `<line x1="${m.l}" x2="${W - m.r}" y1="${yv(v)}" y2="${yv(v)}" stroke="var(--rule)" stroke-width="1"/>`;
+    g += `<text x="${m.l - 8}" y="${yv(v) + 4}" text-anchor="end" style="fill:var(--mute)">${v}</text>`;
+  }
+  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${yv(0)}" y2="${yv(0)}" stroke="var(--ink)" stroke-width="1.5"/>`;
+  years.forEach((y, i) => {
+    const stem = (v, dx, col) => {
+      const cx = x(i) + dx;
+      let t = `<line x1="${cx}" x2="${cx}" y1="${yv(0)}" y2="${yv(v)}" stroke="${col}" stroke-width="2.5"/>`;
+      t += `<circle cx="${cx}" cy="${yv(v)}" r="${v ? 6 : 3.5}" fill="${v ? col : "var(--bg)"}" stroke="${col}" stroke-width="2"/>`;
+      if (v && !narrow) t += `<text x="${cx}" y="${yv(v) - 11}" text-anchor="middle">${v}</text>`;
+      return t;
+    };
+    g += stem(C[i], -off, "var(--co2)") + stem(J[i], off, "var(--ac)");
+    if (!narrow || i % 2 === 1) g += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle" style="fill:var(--mute)">${narrow ? "’" + String(y).slice(2) : y}</text>`;
+  });
+  s.innerHTML = g;
+};
+const ro = new ResizeObserver(draw);
+ro.observe(s);
+
+/* Publications list with search and type filter */
+let kind = "";
+const me = /A\. L\. P\. De Ocampo/g;
+const renderPubs = () => {
+  const q = $("q").value.trim().toLowerCase();
+  const list = PUBS.filter(p => (!kind || p.k === kind) && (!q || (p.t + " " + p.a + " " + p.v + " " + p.y).toLowerCase().includes(q)));
+  $("pubcount").textContent = list.length === PUBS.length ? `${list.length} papers` : `${list.length} of ${PUBS.length} papers`;
+  if (!list.length) { $("publist").innerHTML = `<p class="empty">No papers match “${esc(q)}”.</p>`; return; }
+  const ys = [...new Set(list.map(p => p.y))].sort((a, b) => b - a);
+  $("publist").innerHTML = ys.map(y => `<div class="yearh">${y}</div><ol class="pubs">` + list.filter(p => p.y === y).map(p =>
+    `<li><span class="k ${p.k === "J" ? "j" : ""}">${p.k === "J" ? "Journal" : "Conf."}</span><span class="t">${esc(p.t)}</span>` +
+    (p.a ? `<span class="a">${esc(p.a).replace(me, '<span class="me">A. L. P. De Ocampo</span>')}</span>` : "") +
+    `<span class="v"><i>${esc(p.v)}</i>${p.l ? ` · <a href="${esc(p.l)}">${p.doi ? "doi:" + esc(p.doi) : "Full text"}</a>` : ""}</span></li>`).join("") + `</ol>`).join("");
+};
+$("q").addEventListener("input", renderPubs);
+document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+  kind = b.dataset.k;
+  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c === b)));
+  renderPubs();
+}));
+renderPubs();
+
+/* Gallery and lightbox */
+if (GALLERY.length) {
+  $("gallery").hidden = false;
+  $("navgal").hidden = false;
+  $("galgrid").innerHTML = GALLERY.map((g, i) => `<button type="button" data-i="${i}"><img src="${esc(g.src)}" alt="${esc(g.caption)}" loading="lazy"><span>${esc(g.caption)}${g.year ? ` · ${esc(g.year)}` : ""}</span></button>`).join("");
+  let cur = 0;
+  const lb = $("lb");
+  const show = i => {
+    cur = (i + GALLERY.length) % GALLERY.length;
+    $("lbimg").src = GALLERY[cur].src;
+    $("lbimg").alt = GALLERY[cur].caption;
+    $("lbcap").textContent = GALLERY[cur].caption;
+  };
+  $("galgrid").addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    show(+b.dataset.i);
+    if (lb.showModal) lb.showModal();
+  });
+  $("lbprev").addEventListener("click", () => show(cur - 1));
+  $("lbnext").addEventListener("click", () => show(cur + 1));
+  $("lbclose").addEventListener("click", () => lb.close());
+  lb.addEventListener("keydown", e => {
+    if (e.key === "ArrowLeft") show(cur - 1);
+    if (e.key === "ArrowRight") show(cur + 1);
+  });
+}
+}
+</script>
+</body>
+</html>
